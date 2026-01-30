@@ -53,10 +53,10 @@ udepro-sasspro-scss/
 
 ├──styles 
 
-├──index.html
-
 ├──README.md
 
+├──index.html
+  
 ├──udemigyol.gif
 
 ├──udemigyol.png
